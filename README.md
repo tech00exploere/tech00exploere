@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Priyanshu Chandra
 
-### Software Engineer | Backend & Full-Stack Development | Open Source
+### Software Engineer | Backend & Full-Stack Development | Open Source   
     
 I'm a Computer Science engineer interested in building practical software and solving real-world engineering problems.
 
