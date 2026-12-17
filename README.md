@@ -138,7 +138,7 @@ I enjoy understanding how systems work internally, not just making applications 
         An AI assistant for open-source developers that combines repository context
         and retrieval-augmented generation to support codebase exploration.
       </p>
-      <p><strong>Stack:</strong> Next.js · NestJS · FastAPI · PostgreSQL · Gemini</p>
+      <p><strong>Stack:</strong> Next.js · NestJS · FastAPI · PostgreSQL</p>
       <a href="https://github.com/tech00exploere/issuePilot">Source Code →</a>
     </td>
   </tr>
@@ -149,7 +149,7 @@ I enjoy understanding how systems work internally, not just making applications 
         An AI-enabled agricultural platform connecting farmers, buyers, and
         organizations through role-based workflows and digital market access.
       </p>
-      <p><strong>Stack:</strong> Next.js · Node.js · Express · MongoDB · Gemini</p>
+      <p><strong>Stack:</strong> Node.js · Express · MongoDB</p>
       <a href="https://github.com/tech00exploere/kisaan-setu">Repository</a>
       &nbsp;·&nbsp;
       <a href="https://kisaan-setu-kappa.vercel.app/">Live Demo</a>
@@ -160,7 +160,7 @@ I enjoy understanding how systems work internally, not just making applications 
         A real-time messaging and social networking application with
         interactive communication and live updates.
       </p>
-      <p><strong>Stack:</strong> React · Node.js · Express · MongoDB · Socket.IO</p>
+      <p><strong>Stack:</strong> React · Node.js · Express · MongoDB</p>
       <a href="https://github.com/tech00exploere/connectly--">Repository</a>
       &nbsp;·&nbsp;
       <a href="https://connectly-omega-orpin.vercel.app/register">Live Demo</a>
