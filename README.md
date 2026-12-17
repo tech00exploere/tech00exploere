@@ -5,18 +5,16 @@
 
 <div align="center">
 
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:17365D,100:00ADD8&height=190&section=header&text=Priyanshu%20Chandra&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Backend%20%26%20Full-Stack%20Engineer%20%7C%20Open%20Source&descAlignY=60&descSize=16"
-    width="100%"
-    alt=" Hi, i'm Priyanshu "
-  />
+  <h1>Hi, I'm Priyanshu 👋</h1>
 
   <a href="https://github.com/tech00exploere">
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+reliable+backend+and+full-stack+systems;Contributing+to+open-source+projects;Exploring+Go%2C+system+design+and+AI+engineering;Turning+ideas+into+working+software"
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=38BDF8&center=true&vCenter=true&width=950&height=100&lines=Building+reliable+backend+and+full-stack+systems;Contributing+to+open-source+projects;Exploring+Go%2C+system+design+and+AI+engineering;Turning+ideas+into+working+software"
       alt="Typing introduction"
     />
   </a>
+
+</div>
 
   <p>
     <a href="https://www.linkedin.com/in/priyanshu-chandra-6420b2230/">
