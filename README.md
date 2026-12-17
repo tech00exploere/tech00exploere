@@ -40,23 +40,23 @@
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
 I'm a Computer Science undergraduate passionate about building practical software, solving engineering problems, and contributing to products used by real people.
 
 My primary interests lie in **Backend Engineering, Full-Stack Development, and AI-powered applications**.
 
-- 🔭 **Building:** PERFORMX — a personal performance and productivity platform.
-- 🌱 **Exploring:** Go, backend architecture, networking, system design, and AI engineering.
-- 🤝 **Open Source:** Contributing to projects like [Immich](https://github.com/immich-app/immich) and [Gatus](https://github.com/TwiN/gatus).
-- 💡 **Interested In:** Scalable APIs, database design, reliable systems, and meaningful engineering challenges.
-- ⚡ **Approach:** Build → Debug → Improve → Ship.
+-  **Building:** PERFORMX — a personal performance and productivity platform.
+-  **Exploring:** Go, backend architecture, networking, system design, and AI engineering.
+-  **Open Source:** Contributing to projects like [Immich](https://github.com/immich-app/immich) and [Gatus](https://github.com/TwiN/gatus).
+ -  **Interested In:** Scalable APIs, database design, reliable systems, and meaningful engineering challenges.
+-  **Approach:** Build → Debug → Improve → Ship.
 
 I enjoy understanding how systems work internally, not just making applications work on the surface.
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Languages
 
@@ -135,7 +135,7 @@ I enjoy understanding how systems work internally, not just making applications 
       <a href="https://github.com/tech00exploere/PERFORMX">Source Code →</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/tech00exploere/issuePilot">IssuePilot</a></h3>
+      <h3> <a href="https://github.com/tech00exploere/issuePilot">IssuePilot</a></h3>
       <p>
         An AI assistant for open-source developers that combines repository context
         and retrieval-augmented generation to support codebase exploration.
@@ -146,7 +146,7 @@ I enjoy understanding how systems work internally, not just making applications 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌾 <a href="https://github.com/tech00exploere/kisaan-setu">Kisaan Setu</a></h3>
+      <h3> <a href="https://github.com/tech00exploere/kisaan-setu">Kisaan Setu</a></h3>
       <p>
         An AI-enabled agricultural platform connecting farmers, buyers, and
         organizations through role-based workflows and digital market access.
@@ -206,7 +206,7 @@ Selected contributions:
 
 ---
 
-## 📊 GitHub Statistics
+##  GitHub Statistics
 
 <div align="center">
 
