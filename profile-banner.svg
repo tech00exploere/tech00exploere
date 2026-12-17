@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="55%" stop-color="#17365D"/>
+      <stop offset="100%" stop-color="#00ADD8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="220" rx="18" fill="url(#bg)"/>
+  <circle cx="1060" cy="40" r="180" fill="#FFFFFF" opacity=".04"/>
+  <circle cx="1100" cy="190" r="120" fill="#FFFFFF" opacity=".05"/>
+
+  <text x="65" y="98" fill="#FFFFFF"
+        font-family="Arial, sans-serif"
+        font-size="48" font-weight="700">
+    Priyanshu Chandra
+  </text>
+
+  <text x="68" y="143" fill="#D6EAF8"
+        font-family="Arial, sans-serif"
+        font-size="21">
+    Backend &amp; Full-Stack Engineer | Open Source
+  </text>
+
+  <rect x="68" y="170" width="90" height="4" rx="2" fill="#38BDF8"/>
+</svg>
