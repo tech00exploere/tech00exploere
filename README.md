@@ -8,7 +8,7 @@
   <img
     src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:17365D,100:00ADD8&height=190&section=header&text=Priyanshu%20Chandra&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Backend%20%26%20Full-Stack%20Engineer%20%7C%20Open%20Source&descAlignY=60&descSize=16"
     width="100%"
-    alt="Priyanshu Chandra - Backend and Full-Stack Engineer"
+    alt=" Hi, i'm Priyanshu "
   />
 
   <a href="https://github.com/tech00exploere">
