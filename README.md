@@ -17,7 +17,7 @@
     <img src="https://img.shields.io/badge/Portfolio-Visit-17365D?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="https://stackoverflow.com/users/32798081/priyanshu">
-    <img src="https://img.shields.io/badge/Stack_Overflow-Profile-FE7A16?style=for-the-badge&logo=stackoverflow&logoColor=white" />
+    <img src="https://raw.githubusercontent.com/tech00exploere/tech00exploere/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="90%" />
   </a>
   <a href="https://x.com/Priyanshu214965">
     <img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" />
