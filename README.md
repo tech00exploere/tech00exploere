@@ -121,12 +121,12 @@ I enjoy understanding how systems work internally, not just making applications 
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/tech00exploere/PERFORMX">PERFORMX</a></h3>
+      <h3> <a href="https://github.com/tech00exploere/PERFORMX">PERFORMX</a></h3>
       <p>
         A personal performance and self-improvement platform for tracking goals,
         daily activities, routines, focus sessions, and progress.
@@ -157,7 +157,7 @@ I enjoy understanding how systems work internally, not just making applications 
       <a href="https://kisaan-setu-kappa.vercel.app/">Live Demo</a>
     </td>
     <td width="50%" valign="top">
-      <h3>💬 <a href="https://github.com/tech00exploere/connectly--">Connectly</a></h3>
+      <h3> <a href="https://github.com/tech00exploere/connectly--">Connectly</a></h3>
       <p>
         A real-time messaging and social networking application with
         interactive communication and live updates.
@@ -172,12 +172,12 @@ I enjoy understanding how systems work internally, not just making applications 
 
 ---
 
-## 🌍 Open Source Contributions
+##  Open Source Contributions
 
 I enjoy working on existing codebases, understanding unfamiliar architectures,
 debugging issues, and contributing improvements that benefit the wider developer community.
 
-### 📸 [Immich](https://github.com/immich-app/immich)
+###  [Immich](https://github.com/immich-app/immich)
 
 An open-source photo and video management platform.
 
@@ -187,7 +187,7 @@ An open-source photo and video management platform.
 
 [Explore Immich →](https://github.com/immich-app/immich)
 
-### 🟢 [Gatus](https://github.com/TwiN/gatus)
+###  [Gatus](https://github.com/TwiN/gatus)
 
 An open-source automated service health monitoring platform written in Go.
 
@@ -226,7 +226,7 @@ Selected contributions:
 
 ---
 
-## 🏙️ Contribution Skyline
+##  Contribution Skyline
 
 <div align="center">
 
@@ -240,7 +240,7 @@ Selected contributions:
 
 ---
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 I'm interested in backend engineering, full-stack development, AI-powered
 applications, and meaningful open-source collaboration.
