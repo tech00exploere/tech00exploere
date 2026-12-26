@@ -138,11 +138,11 @@ CS undergrad building **Flutter** apps and the **Go / Node.js** backends behind 
 
 <div align="center">
 
-  <img
+  <!-- <img
     height="165"
     src="https://github-readme-stats.vercel.app/api?username=tech00exploere&show_icons=true&rank_icon=github&hide_border=true&theme=transparent"
     alt="GitHub statistics"
-  />
+  /> -->
 
   <img
     height="165"
