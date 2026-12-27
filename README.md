@@ -36,7 +36,7 @@
 CS undergrad building **Flutter** apps and the **Go / Node.js** backends behind them. Mostly focused on offline-first mobile architecture, real-time sync, and open-source work.
 
 - 📱 Building **[SwiftRoute](https://github.com/tech00exploere/swiftroute)** and **[PERFORMX](https://github.com/tech00exploere/PERFORMX)**
- - 🌐 Open-source contributor <!--to **[Immich](https://github.com/immich-app/immich)** and **[Gatus](https://github.com/TwiN/gatus)** -->
+ - 🌐 Open-source contributor to **[Immich](https://github.com/immich-app/immich)** and **[Gatus](https://github.com/TwiN/gatus)** 
 - 🏆 500+ DSA problems solved — **LeetCode Knight** & **CodeChef 3-Star**
 
 ---
