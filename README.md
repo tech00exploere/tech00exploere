@@ -47,18 +47,6 @@
 - **Problem Solving:** **500+ DSA problems** solved in C++ · **LeetCode Knight (1,800+)** · **CodeChef 3-Star**.
 
 ---
-
-## Experience
-
-**Data Associate L1 (Remote)** — *Infotact Solutions* · `Sep 2026 – Present`
-- Build Python-based automation and data pipelines for extraction, transformation, and validation.
-- Integrate third-party REST APIs to keep recurring data workflows reliable and maintainable.
-
-**Full Stack Development Intern (Remote)** — *Infotech Services*
-- Translated Figma designs into responsive front-end components and shipped full-stack web features in a synchronous 6-day/week remote team.
-
----
-
 ## Featured Projects
 
 <table>
