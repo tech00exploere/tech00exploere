@@ -109,7 +109,7 @@
 ### [Immich](https://github.com/immich-app/immich) — *10+ merged PRs (Self-hosted photo &amp; video platform)*
 - **Mobile (Flutter):** Fixed backup timeline refresh bugs for motion photos.
 - **Backend (NestJS):** Added empty-list guards and companion-file checks.
-- **Web:** Fixed geolocation cleanup after partial refreshes ([`#33708`](https://github.com/immich-app/immich/pull/33708)), ContextMenu z-index, and post-delete folder updates.
+- **Web:** Fixed ContextMenu z-index and post-delete folder updates.
 
 ### [Gatus](https://github.com/TwiN/gatus) — *Go &amp; Networking (Service health monitoring)*
 - Added structured OIDC diagnostic logging ([`#1862`](https://github.com/TwiN/gatus/pull/1862), released in `v5.38.0`).
